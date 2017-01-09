@@ -1,7 +1,7 @@
 # Basic Turtles
 
 <table class="sortable">
-<col width="27%">
+<col width="265">
 <col width="0%">
 <col width="0%">
 <tr>	<th>Name</th>	<th>Return</th>	<th>Description</th></tr>	</tr>

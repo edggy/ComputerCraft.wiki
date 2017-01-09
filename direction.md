@@ -4,10 +4,10 @@ Represents a relative or absolute direction
 
 ## Functions
 
-<table class="sortable">
-<col width="250">
-<col width="0%">
-<col width="65%">
+<table class="sortable" width="100%">
+<col width="250*">
+<col width="1%">
+<col width="*%">
 <tr>	<th>	Name	</th>	<th>	Return	</th>	<th>	Description	</th>	</tr>
 <tr>	<td>	direction(<a title = string href="string">dir</a>)	</td>	<td>	<a title = direction href="direction">Direction</a>	</td>	<td>	Accepts the case-insensitive strings    	</td>	</tr>
 <tr>	<td>	direction.opposite(<a title = direction href="direction">self</a>)	</td>	<td>	<a title = direction href="direction">Direction</a>	</td>	<td>	Returns the opposite direction.	</td>	</tr>

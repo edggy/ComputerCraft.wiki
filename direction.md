@@ -9,7 +9,8 @@ Represents a relative or absolute direction
 <col width="1%">
 <col width="*%">
 <tr>	<th>	Name	</th>	<th>	Return	</th>	<th>	Description	</th>	</tr>
-<tr>	<td>	direction(<a title = string href="string">dir</a>)	</td>	<td>	<a title = direction href="direction">Direction</a>	</td>	<td>	Accepts the case-insensitive strings    	</td>	</tr>
+<tr>	<td>	direction(<a title = string href="string">str</a>)	</td>	<td>	<a title = direction href="direction">Direction</a>	</td>	<td>	Accepts the case-insensitive strings    	</td>	</tr>
+<tr>	<td>	direction(<a title = vector href="vector">vec</a>, [<a title = boolean href="boolean">absolute</a>])	</td>	<td>	<a title = direction href="direction">Direction</a>	</td>	<td>	Accepts vectors    	</td>	</tr>
 <tr>	<td>	direction.opposite(<a title = direction href="direction">self</a>)	</td>	<td>	<a title = direction href="direction">Direction</a>	</td>	<td>	Returns the opposite direction.	</td>	</tr>
 <tr>	<td>	direction.absolute(<a title = direction href="direction">self</a>)	</td>	<td>	<a title = direction href="direction">Direction</a>	</td>	<td>	Returns the absolute direction.	</td>	</tr>
 <tr>	<td>	direction.relative(<a title = direction href="direction">self</a>)	</td>	<td>	<a title = direction href="direction">Direction</a>	</td>	<td>	Returns the relative direction.	</td>	</tr>
